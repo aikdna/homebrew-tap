@@ -1,6 +1,6 @@
 cask "kdna-reader" do
-  version "0.3.8,34"
-  sha256 "9719ecd8f831719ba43a7c9c34b6bdfe2f59bf22cedc3feb2473259333b78ffa"
+  version "0.3.9,35"
+  sha256 "ee764d6f861092eeffb205d057cbd5fdee458219862aed08aad66bd52c28e768"
 
   url "https://github.com/aikdna/kdna-reader-releases/releases/download/v#{version.csv.first}-build#{version.csv.second}/KDNA-Reader-#{version.csv.first}-build#{version.csv.second}-arm64.zip"
   name "KDNA Reader"
