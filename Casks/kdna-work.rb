@@ -1,6 +1,6 @@
 cask "kdna-work" do
-  version "0.2.2"
-  sha256 "e48d9e0945a3dab38bbe0d5ae6f1c2793f12a0d1c60f7cfde3e3f83023345d35"
+  version "0.3.0"
+  sha256 "9b8f1ddbbbc660bcbad91ca95cec62b03b46860bfdcba8ef05d21761475c235d"
 
   url "https://dl.aikdna.com/work/#{version}/kdna-work_#{version}_aarch64.dmg"
   name "KDNA Work"
