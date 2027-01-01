@@ -6,7 +6,7 @@ Official Homebrew Cask tap for Apple-notarized macOS desktop applications from t
 
 | Cask | Application | Release | Notes |
 | :--- | :--- | :--- | :--- |
-| `kdna-work` | [KDNA Work](https://kdnawork.com) — Open-source desktop workstation for authoring and using `.kdna` judgment files (`Apache-2.0`) | `v0.3.0` (`160.6 MB`, Apple silicon, macOS `13`+, notarized) | Bundle ID `com.aikdna.kdnawork`; runs locally without signing in using your chosen model provider or local Ollama |
+| `kdna-work` | [KDNA Work](https://kdnawork.com) — Open-source desktop workstation for authoring and using `.kdna` judgment files (`Apache-2.0`) | `v0.3.1` (`160.5 MB`, Apple silicon, macOS `13`+, notarized) | Bundle ID `com.aikdna.kdnawork`; runs locally without signing in using your chosen model provider or local Ollama |
 | `kdna-reader` | [KDNA Reader](https://github.com/aikdna/kdna-reader) — Open-source (`Apache-2.0`) offline `.kdna` reader and topology inspector | `v0.4.1 (build 41)` (`8.20 MiB` DMG / `7.49 MiB` Cask ZIP, Apple silicon, notarized) | Opens local public and password-protected `.kdna` files offline without signing in; bundles bilingual *AIKDNA Whitepaper* `2.2.2` (`44` judgments) |
 
 ## Install
